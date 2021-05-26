@@ -11,7 +11,7 @@
 * pisteiden lisäämisen logiikka osaa aina muuttaa pakottaa ensin punaisen pallon
 * virhepistetilaan pääsee painamalla virhetila pois-näppäintä
 * virhepistetilassa aktiivinen pelaaja painaa virheen määrää vastaavaa näppäintä, jolloin vastustaja saa näppäimen määräämän määrän pisteitä
-* takaisin normaaliin pistelisäystlaan painamalla samaa näppäintä uudestaan
+* takaisin normaaliin pistelisäystilaan painamalla samaa näppäintä uudestaan
 * virhepistetilassa ei ole mahdollista painaa kuin palloja joiden arvo on 4-7, virheen arvon mukaisesti
 * virhepistetila muuttaa sovelluksen taustavärin
 * pelin lopettaminen pysäyttää kellon
