@@ -10,8 +10,8 @@ Projekti lyödään liikkeelle syksyllä 2020. Projektin alustava lopetus kevä�
 
 ## Alustava aikataulu
 
-syksy 2020 - suunnittelu ja dokumentointi
-kevät 2021 - toteuttaminen ja dokumointi
+* syksy 2020 - suunnittelu ja dokumentointi
+* kevät 2021 - toteuttaminen ja dokumointi
 
 # Projektin haasteet
 Suurimpana haasteena projektin toteuttamiselle aikataulussa on projektin päätoteuttajan päätoiminen työ.
@@ -20,7 +20,7 @@ Suurimpana haasteena projektin toteuttamiselle aikataulussa on projektin pääto
 Projektin tärkein osa on itse laskuri ja pelin loppumisen jälkeinen tuloksien ylöskirjaaminen tiedostoon talteen.
 Tärkeimmät toteutukset tullaan toteuttamaan Javalla ja vähemmän oleelliset ja toteutusta tarvitsevat luokat tullaan toteuttamaan Kotlinilla.
 
-Toteutus tullaan aloittamaan laskurin toiminnan toteuttamisella.
-Laskurin toteutuksen jälkeen toteutetaan tiedostoon tallennus.
-Seuraava toiminto lienee huipputuloksien esittäminen sovelluksessa.
-Neljäntenä toteutetaan kartan ja kartalla esitettävien markkereiden toiminta.
+* Toteutus tullaan aloittamaan laskurin toiminnan toteuttamisella.
+* Laskurin toteutuksen jälkeen toteutetaan tiedostoon tallennus.
+* Seuraava toiminto lienee huipputuloksien esittäminen sovelluksessa.
+* Neljäntenä toteutetaan kartan ja kartalla esitettävien markkereiden toiminta.
