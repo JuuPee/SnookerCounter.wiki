@@ -18,7 +18,7 @@ tarkoituksena käyttää enemmän aikaa, mutta olen realisti.
 Suurimpana haasteena projektin toteuttamiselle aikataulussa on projektin päätoteuttajan päätoiminen työ.
 
 # Projektin tarkempi toteuttaminen
-Projektin tärkein osa on itse laskuri ja pelin loppumisen jälkeinen tuloksien ylöskirjaaminen tiedostoon talteen.
+Projektin tärkeimmät osat on itse laskuri ja pelin loppumisen jälkeinen tuloksien ylöskirjaaminen tiedostoon talteen.
 Tärkeimmät toteutukset tullaan toteuttamaan Javalla ja vähemmän oleelliset ja toteutusta tarvitsevat luokat tullaan toteuttamaan Kotlinilla.
 
 * Toteutus tullaan aloittamaan laskurin toiminnan toteuttamisella.
