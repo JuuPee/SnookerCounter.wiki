@@ -1,4 +1,4 @@
-# Raportointia suunnittelun ja rapotoinnin ajalta
+# Raportointia suunnittelun ja rapotorinnin ajalta
 Suunnittelun edetessä sain päähäni kaikkea uutta logiikkaa, jota lopullinen sovelluksen toiminta tarvitsee. Jotta sovellus toimisi kuten säännöt sanovat, logiikka pellin alla on oltava melkoinen. Aikaa suunnitteluun ja raportointiin meni suunnilleen se suunniteltu aika, toki laskin siihen vähän kevyempääkin suunnittelua koskeneen ajan.
 
 # Raportointia toteutuksen aikana
