@@ -3,3 +3,4 @@ Suunnittelun edetessä sain päähäni kaikkea uutta logiikkaa, jota lopullinen 
 
 # Raportointia toteutuksen aikana
 Toteutuksen aikana olen huomannut että jotkin logiikan osat on aika haastava toteuttaa. Toteutukseen menee enemmän aikaa kun alustavasti suunnittelin, Kotlinin koodaus ei meinannut millään onnistua, mutta lopputulos oli suunnitellun mukainen senkin osalta. 
+Alustava suunnitelma toteutuksen osalta koki muutoksia niin ulkonäöllisen kuin logiikankin puolesta.
