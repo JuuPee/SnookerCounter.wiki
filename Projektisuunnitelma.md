@@ -8,10 +8,11 @@ Projektissa on tarkoituksena toteuttaa sovellus Android Studiolla, Javan ja Kotl
 # Projektin aikataulu
 Projekti lyödään liikkeelle syksyllä 2020. Projektin alustava lopetus keväällä 2021. 
 
-## Alustava aikataulu
+## aikataulusuunnitelma
+* suunnittelu/dokumentointi ~50 tuntia
+* toteutus ~50 tuntia
 
-* syksy 2020 - suunnittelu ja dokumentointi
-* kevät 2021 - toteuttaminen ja dokumointi
+tarkoituksena käyttää enemmän aikaa, mutta olen realisti.
 
 # Projektin haasteet
 Suurimpana haasteena projektin toteuttamiselle aikataulussa on projektin päätoteuttajan päätoiminen työ.
