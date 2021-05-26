@@ -23,5 +23,5 @@ Tärkeimmät toteutukset tullaan toteuttamaan Javalla ja vähemmän oleelliset j
 
 * Toteutus tullaan aloittamaan laskurin toiminnan toteuttamisella.
 * Laskurin toteutuksen jälkeen toteutetaan tiedostoon tallennus.
-* Seuraava toiminto lienee huipputuloksien esittäminen sovelluksessa.
+* Seuraava toteutettava toiminto huipputuloksien esittäminen sovelluksessa.
 * Neljäntenä toteutetaan kartan ja kartalla esitettävien markkereiden toiminta.
